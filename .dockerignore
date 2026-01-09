@@ -1,0 +1,7 @@
+node_modules
+.git
+.vscode
+*.log
+README_DEPLOY.md
+# keep Dockerfile and compose in context
+# do not exclude image assets (png/jpg) used by the site
